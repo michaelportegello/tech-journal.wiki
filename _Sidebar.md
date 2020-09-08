@@ -1,2 +1,3 @@
 # Tech Journals
- * [[SYS 255]]
+ * [[Home]]
+     * [[SYS 255]]
