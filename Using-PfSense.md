@@ -3,6 +3,15 @@
 * In the console you can view your network interaces and their assigned IP addresses
 * You can enter 0-16 for any of the options listed
 # PfSense Web Interface
-
+![image](https://user-images.githubusercontent.com/70924561/92424117-648f9d80-f151-11ea-8a2f-665e683b5854.png)
+* Defualt login for pfsense:
+    * Username: admin
+    * Password: pfsense
+* Upon first time login you will be prompted with a setup wizard
+    * Change hostname
+    * Change domain name
+    * Add DNS server
+    * Allow private networks from entering via WAN
+    * Set new password
 # Link to PfSense
 https://www.pfsense.org/
