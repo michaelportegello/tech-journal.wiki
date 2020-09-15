@@ -17,7 +17,5 @@ After setting up the reverse look up zone go back to your forward lookup zone an
 ![image](https://user-images.githubusercontent.com/70924561/93155094-47b81480-f6d3-11ea-883b-ccb5a4f11476.png)
 
 As seen in this image you will need to uncheck, apply, recheck, and apply.
-# Creating Users
 
-We will be creating two user accounts, an administrator with elevated privileges and a user.
-
+Now with these zones created it's time to add some users to the domain.
