@@ -22,6 +22,9 @@ ls - list files in current directory
 
 groups - list users and their respective groups
 
+history - recites the history of commands used
+        - '-c' clears the history
+
 exit - logout command
 
 man hier - access manual and its hierarchy's
