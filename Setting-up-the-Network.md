@@ -19,11 +19,3 @@ To assist with the networking process nmtui will provide an interface for easy c
 ![image](https://user-images.githubusercontent.com/70924561/93817970-b93e1880-fc27-11ea-8692-c4dabda5b035.png)
 
 1. Set system hostname
-
-## Adding elavated user
-
-1. In the linux kernal enter the command - "useradd (username)"
-2. Set password with command - "passwd (username)"
-3. Move to administrator group (wheel) - "usermod -aG wheel (username)"
-
-_Usermod adds user to group. -a appends to group. -G  removes from previous group. Wheel is the admin group._
