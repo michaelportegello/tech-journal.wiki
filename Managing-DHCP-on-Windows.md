@@ -1,0 +1,17 @@
+# Installing DHCP
+
+![image](https://user-images.githubusercontent.com/70924561/94496042-53223a00-01c1-11eb-9d09-0c7d68529af6.png)
+
+Entering the following command in Powershell will initiate an install of the DHCP administrator tool.
+
+# Managing DHCP
+
+![image](https://user-images.githubusercontent.com/70924561/94496127-82d14200-01c1-11eb-8050-54d2e8eed709.png)
+
+Within the Server Manager you will now have the DHCP tool to configure.
+
+You will need to define the domain, the default gateway, scope of ip addresses and length of lease.
+
+To view information on your DHCP you can enter the following command into Powershell.
+
+![image](https://user-images.githubusercontent.com/70924561/94496325-0b4fe280-01c2-11eb-80f9-7c5e2db67499.png)
