@@ -15,3 +15,5 @@ You will need to define the domain, the default gateway, scope of ip addresses a
 To view information on your DHCP you can enter the following command into Powershell.
 
 ![image](https://user-images.githubusercontent.com/70924561/94496325-0b4fe280-01c2-11eb-80f9-7c5e2db67499.png)
+
+For more information on Windows Powershell commands: https://techcommunity.microsoft.com/t5/itops-talk-blog/how-to-manage-dhcp-using-powershell/ba-p/744461
