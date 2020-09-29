@@ -22,13 +22,14 @@ Within the file you want to navigate below the comments and enter the following 
 Here we are enting the domains address that the serivce will run on and include the scope of ip addresses we want to assign.
 
 It is important to save the file when you're done so the following are useful commands for the Vi text editor.
+* i - to insert
 * :wq - write and quit
 * :q - quit without writing
 * :e - edit file name
 * :e! - revert to previous file save
 * :f - show current file being edited
 * arrow keys - navigation witin the file
-* : - sends you to command line
+* esc - sends you to command line
 
 # Starting DHCP
 
