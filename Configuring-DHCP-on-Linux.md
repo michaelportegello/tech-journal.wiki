@@ -39,8 +39,14 @@ It is important to save the file when you're done so the following are useful co
 
 ![image](https://user-images.githubusercontent.com/70924561/94495670-5cf76d80-01c0-11eb-87eb-eaf9088666a0.png)
 
+# Enable on Boot
+
+![image](https://user-images.githubusercontent.com/70924561/95025560-9d3f6b80-0658-11eb-96cb-c654dc126c4c.png)
+
 # Starting DHCP on Boot
 
-![image](https://user-images.githubusercontent.com/70924561/94495760-916b2980-01c0-11eb-8e0d-3f6712a12bf6.png)
+![image](https://user-images.githubusercontent.com/70924561/95025578-bea05780-0658-11eb-9168-25574a6d885c.png)
 
+# Reload
 
+![image](https://user-images.githubusercontent.com/70924561/95025599-e2fc3400-0658-11eb-8389-429f5a75ed56.png)
