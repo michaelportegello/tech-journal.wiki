@@ -10,7 +10,7 @@
 
 After installing ADDS it's now time to configure and deploy.
 
-1. Select "Add a new forest" and choose a name for the domain
+1. Select "Add a new forest" and choose a name for the domain (michael.local)
 2. You will also need to create a password for recovery
 
 You can now login with the active directory administrator account.
