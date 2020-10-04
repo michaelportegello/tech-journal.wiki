@@ -1,7 +1,7 @@
 # Reverse Lookup Zone
 
 1. Navigate to "Reverse Lookup Zones" and create a new zone within your DNS manager.
-2. Enter your network ID - the first three octets into the wizard shown below
+2. Enter your network ID - the first three octets into the wizard shown below (10.0.5)
 
 ![image](https://user-images.githubusercontent.com/70924561/93154781-7ed9f600-f6d2-11ea-8966-975b6f75baf6.png)
 
