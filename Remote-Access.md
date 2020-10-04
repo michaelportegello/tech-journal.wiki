@@ -4,6 +4,13 @@
 2. Now enter "ssh (name)@(hostname)
 3. Enter password of Linux machine
 
+# Installing PuTTY
+* Within 'Server Mangager' Disable IE Enchanced Security
+    * Administators - Off
+    * Users - On
+* Install PuTTY
+* Connect through host name or IP (dhcp01-michael)
+
 # Useful commands
 
 sudo - used before a command will use as root
