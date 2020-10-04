@@ -5,7 +5,7 @@ We will be creating two user accounts, an administrator with elevated privileges
 1. Navigate to the active directory and local your local domain and find the users folder.
 2. Right click --> New --> User
 3. Fill in first name/last name aswell as a distinction that this will be an admin account.
-   ex. user(admin), userA, user(adm)
+   ex. user(admin), userA, user(adm) (michael.portegello-adm)
 4. Now right click this new user --> Add to a group --> add to the "Domain Admins" group.
 
 ### User Account
