@@ -9,9 +9,9 @@
     * Username: admin
     * Password: pfsense
 * Upon first time login you will be prompted with a setup wizard
-    * Change hostname
-    * Change domain name
-    * Add DNS server
+    * Change hostname (fw01-michael)
+    * Change domain name (michael.local)
+    * Add DNS server (8.8.8.8)
     * Allow private networks from entering via WAN
     * Set new password
 # Link to PfSense
