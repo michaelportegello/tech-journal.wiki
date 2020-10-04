@@ -18,4 +18,4 @@ To assist with the networking process nmtui will provide an interface for easy c
 
 ![image](https://user-images.githubusercontent.com/70924561/93817970-b93e1880-fc27-11ea-8692-c4dabda5b035.png)
 
-1. Set system hostname
+1. Set system hostname (dhcp01-michael)
