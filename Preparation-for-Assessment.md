@@ -54,6 +54,16 @@ Referance the following [tech journal](https://github.com/michaelportegello/tech
 
 Referance the following [tech journal](https://github.com/michaelportegello/tech-journal/wiki/Creating-and-Assigning-Users) to add a system to a domain.
 
+## DHCP01 addition to domain
+
+Referance the following [tech journal](https://github.com/michaelportegello/tech-journal/wiki/Setting-up-the-Network) for utilizing nmtui.
+
+Match these network settings
+
+![image](https://user-images.githubusercontent.com/70924561/95025772-230fe680-065a-11eb-96f9-86460e051272.png)
+
+Add dhcp01-michael to domain wih the following for [tech journal](https://github.com/michaelportegello/tech-journal/wiki/New-Linux-User-Creation-and-Addition-to-Domain) for referance. (ip address is 10.0.5.3)
+
 ### DHCP
 
 Remote Access the DHCP server from AD01 with the following [tech journal](https://github.com/michaelportegello/tech-journal/wiki/Remote-Access) for referance.
@@ -65,3 +75,5 @@ Change networking on WKS01 to use dynamic addressing instead of static.
 ![image](https://user-images.githubusercontent.com/70924561/95025622-2eaedd80-0659-11eb-9236-a26e446ca956.png)
 
 ipconfig /all should now display a DHCP server.
+
+Adding DHCP on windows to change lease time (1 hour - max 4 hours): [https://github.com/michaelportegello/tech-journal/wiki/Managing-DHCP-on-Windows](https://github.com/michaelportegello/tech-journal/wiki/Managing-DHCP-on-Windows)
