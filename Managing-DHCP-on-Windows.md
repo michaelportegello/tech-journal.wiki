@@ -17,3 +17,14 @@ To view information on your DHCP you can enter the following command into Powers
 ![image](https://user-images.githubusercontent.com/70924561/94496325-0b4fe280-01c2-11eb-80f9-7c5e2db67499.png)
 
 For more information on Windows Powershell commands: https://techcommunity.microsoft.com/t5/itops-talk-blog/how-to-manage-dhcp-using-powershell/ba-p/744461
+
+# How to Add a Default Gateway
+
+1. Navigate to your DHCP server
+2. Enter the "scope options" menu
+3. Check the third box called "Router 03"
+4. Add the IP address of your desired default gateway
+5. Apply, and hit "Ok"
+6. You shoul now see a router in your scope of devices
+
+You may need to restart the server to see this change.
