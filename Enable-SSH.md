@@ -7,3 +7,5 @@ After setting hostname/domain/user type -
 * login local
 
 Should now be able to SSH in to switch.
+
+* ssh -I username ip
