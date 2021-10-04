@@ -11,7 +11,11 @@ Minicom set up -
 Allowing telnet to access - 
 
 Switch(config)#line vty 0 15
+
 Switch(config-line)#exec-timeout 8 20
+
 Switch(config-line)#logging synchronous
+
 Switch(config-line)#login
+
 Switch(config-line)#history size 15
