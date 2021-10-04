@@ -11,3 +11,6 @@ Removing IP -
 
 Save configurations - 
 * copy running-config startup-config
+
+Show Mac address table - 
+* show mac address-table
